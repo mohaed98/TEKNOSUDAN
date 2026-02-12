@@ -1,0 +1,7 @@
+{
+  "name": "TechnoSudan - Building the Future",
+  "description": "A professional tech initiative platform empowering Sudanese youth in Robotics, AI, and Software Engineering.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
